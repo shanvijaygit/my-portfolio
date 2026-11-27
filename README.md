@@ -1,4 +1,4 @@
-# Your Name — Portfolio
+Vijayaragavan S   — Portfolio
 
 A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. No build step or dependencies required.
 
